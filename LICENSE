@@ -1,0 +1,9 @@
+
+---
+
+# 📤 How to Upload to GitHub
+
+## 1. Initialize project
+
+```bash
+git init
